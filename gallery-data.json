@@ -360,36 +360,6 @@
         "src": "assets/projects/2025/Bathroom-Menlo Park-2025_04.jpeg"
     },
     {
-        "location": "Showroom",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/Archive/Kitchen-Showroom_05.jpeg"
-    },
-    {
-        "location": "Showroom",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/Archive/Kitchen-Showroom_04.jpeg"
-    },
-    {
-        "location": "Showroom",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/Archive/Kitchen-Showroom_03.jpeg"
-    },
-    {
-        "location": "Showroom",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/Archive/Kitchen-Showroom_02.jpeg"
-    },
-    {
-        "location": "Showroom",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/Archive/Kitchen-Showroom_01.jpeg"
-    },
-    {
         "location": "Santa Clara",
         "filter_tag": "kitchen",
         "year": "2024",
@@ -730,108 +700,6 @@
         "filter_tag": "bathroom",
         "year": "2024",
         "src": "assets/projects/2024/Bathroom-Cupertino-2024_01.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "outdoor",
-        "year": "2024",
-        "src": "assets/projects/Archive/Outdoor-Bay Area_07.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "outdoor",
-        "year": "2024",
-        "src": "assets/projects/Archive/Outdoor-Bay Area_06.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "outdoor",
-        "year": "2024",
-        "src": "assets/projects/Archive/Outdoor-Bay Area_05.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "outdoor",
-        "year": "2024",
-        "src": "assets/projects/Archive/Outdoor-Bay Area_04.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "outdoor",
-        "year": "2024",
-        "src": "assets/projects/Archive/Outdoor-Bay Area_03.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "outdoor",
-        "year": "2024",
-        "src": "assets/projects/Archive/Outdoor-Bay Area_02.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "outdoor",
-        "year": "2024",
-        "src": "assets/projects/Archive/Outdoor-Bay Area_01.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/Archive/Kitchen-Bay Area_01.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "fireplace",
-        "year": "2024",
-        "src": "assets/projects/Archive/Fireplace-Bay Area_09.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "fireplace",
-        "year": "2024",
-        "src": "assets/projects/Archive/Fireplace-Bay Area_08.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "fireplace",
-        "year": "2024",
-        "src": "assets/projects/Archive/Fireplace-Bay Area_07.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "fireplace",
-        "year": "2024",
-        "src": "assets/projects/Archive/Fireplace-Bay Area_06.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "fireplace",
-        "year": "2024",
-        "src": "assets/projects/Archive/Fireplace-Bay Area_05.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "fireplace",
-        "year": "2024",
-        "src": "assets/projects/Archive/Fireplace-Bay Area_04.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "fireplace",
-        "year": "2024",
-        "src": "assets/projects/Archive/Fireplace-Bay Area_03.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "fireplace",
-        "year": "2024",
-        "src": "assets/projects/Archive/Fireplace-Bay Area_02.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "fireplace",
-        "year": "2024",
-        "src": "assets/projects/Archive/Fireplace-Bay Area_01.jpeg"
     },
     {
         "location": "Atherton",
@@ -1828,5 +1696,137 @@
         "filter_tag": "bathroom",
         "year": "2018",
         "src": "assets/projects/2018/Bathroom-Bay Area-2018_01.jpeg"
+    },
+    {
+        "location": "Showroom",
+        "filter_tag": "kitchen",
+        "year": "Before",
+        "src": "assets/projects/Archive/Kitchen-Showroom_05.jpeg"
+    },
+    {
+        "location": "Showroom",
+        "filter_tag": "kitchen",
+        "year": "Before",
+        "src": "assets/projects/Archive/Kitchen-Showroom_04.jpeg"
+    },
+    {
+        "location": "Showroom",
+        "filter_tag": "kitchen",
+        "year": "Before",
+        "src": "assets/projects/Archive/Kitchen-Showroom_03.jpeg"
+    },
+    {
+        "location": "Showroom",
+        "filter_tag": "kitchen",
+        "year": "Before",
+        "src": "assets/projects/Archive/Kitchen-Showroom_02.jpeg"
+    },
+    {
+        "location": "Showroom",
+        "filter_tag": "kitchen",
+        "year": "Before",
+        "src": "assets/projects/Archive/Kitchen-Showroom_01.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "outdoor",
+        "year": "Before",
+        "src": "assets/projects/Archive/Outdoor-Bay Area_07.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "outdoor",
+        "year": "Before",
+        "src": "assets/projects/Archive/Outdoor-Bay Area_06.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "outdoor",
+        "year": "Before",
+        "src": "assets/projects/Archive/Outdoor-Bay Area_05.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "outdoor",
+        "year": "Before",
+        "src": "assets/projects/Archive/Outdoor-Bay Area_04.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "outdoor",
+        "year": "Before",
+        "src": "assets/projects/Archive/Outdoor-Bay Area_03.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "outdoor",
+        "year": "Before",
+        "src": "assets/projects/Archive/Outdoor-Bay Area_02.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "outdoor",
+        "year": "Before",
+        "src": "assets/projects/Archive/Outdoor-Bay Area_01.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "kitchen",
+        "year": "Before",
+        "src": "assets/projects/Archive/Kitchen-Bay Area_01.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "fireplace",
+        "year": "Before",
+        "src": "assets/projects/Archive/Fireplace-Bay Area_09.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "fireplace",
+        "year": "Before",
+        "src": "assets/projects/Archive/Fireplace-Bay Area_08.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "fireplace",
+        "year": "Before",
+        "src": "assets/projects/Archive/Fireplace-Bay Area_07.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "fireplace",
+        "year": "Before",
+        "src": "assets/projects/Archive/Fireplace-Bay Area_06.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "fireplace",
+        "year": "Before",
+        "src": "assets/projects/Archive/Fireplace-Bay Area_05.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "fireplace",
+        "year": "Before",
+        "src": "assets/projects/Archive/Fireplace-Bay Area_04.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "fireplace",
+        "year": "Before",
+        "src": "assets/projects/Archive/Fireplace-Bay Area_03.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "fireplace",
+        "year": "Before",
+        "src": "assets/projects/Archive/Fireplace-Bay Area_02.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "fireplace",
+        "year": "Before",
+        "src": "assets/projects/Archive/Fireplace-Bay Area_01.jpeg"
     }
 ]

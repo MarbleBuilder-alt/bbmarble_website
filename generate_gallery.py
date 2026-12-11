@@ -33,7 +33,7 @@ for root, dirs, files in os.walk(base_dir):
             # Default values
             filter_tag = "other"
             detected_loc = "Project"
-            year_tag = os.path.basename(root) if os.path.basename(root).isdigit() else "2024"
+            year_tag = os.path.basename(root) if os.path.basename(root).isdigit() else "Before"  # Archive: no known year
 
             # 1. Extract Room Type
             for room in room_types:
@@ -93,7 +93,7 @@ now = int(time.time())
 for item in gallery_data:
     item['_added'] = added.get(item['src'], now)
 
-gallery_data.sort(key=lambda x: (x['year'], x['_added'], x['location'], x['src']), reverse=True)
+gallery_data.sort(key=lambda x: (x['year'] if x['year'].isdigit() else '0000', x['_added'], x['location'], x['src']), reverse=True)
 for item in gallery_data:
     del item['_added']
 

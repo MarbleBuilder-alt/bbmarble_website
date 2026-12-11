@@ -8,6 +8,7 @@ Source for https://www.bbmarble.com (GitHub Pages, deploys from `main`).
    (room first: Kitchen, Bathroom, Fireplace, Laundry, Outdoor or Other; then the city).
    Number photos 01, 02, ... within each room/city/year. Use "Bay Area" when the city is unknown.
    Photos with no known year go in `assets/projects/Archive/` without a year, e.g. `Fireplace-Bay Area_01.jpeg`.
+   The Projects page lists them last, labelled "Before <earliest year>" (currently "Before 2018").
 2. Run `python3 generate_gallery.py`. It refreshes `gallery-data.json` and then rebuilds
    `projects.html` and the small preview images in `assets/projects-web/` (needs Pillow:
    `pip3 install Pillow`).
