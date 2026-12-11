@@ -32,7 +32,12 @@
   "palo-alto-2025": {
     "title": "Palo Alto 2025",
     "en": "",
-    "zh": ""
+    "zh": "",
+    "heading_en": "Café counters in Palo Alto",
+    "heading_zh": "帕洛阿尔托咖啡馆台面",
+    "types": [
+      "commercial"
+    ]
   },
   "cupertino-2025": {
     "title": "Cupertino 2025",
