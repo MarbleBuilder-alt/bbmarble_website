@@ -1,0 +1,20 @@
+# bbmarble_website
+
+Source for https://www.bbmarble.com (GitHub Pages, deploys from `main`).
+
+## Adding project photos
+
+1. Put new photos in `assets/projects/<year>/`, named like `Kitchen-Cupertino-2026_01.jpg`
+   (room first: Kitchen, Bathroom, Fireplace, Laundry, Outdoor or Other; then the city).
+2. Run `python3 generate_gallery.py`. It refreshes `gallery-data.json` and then rebuilds
+   `projects.html` and the small preview images in `assets/projects-web/` (needs Pillow:
+   `pip3 install Pillow`).
+3. Optional: add a one-line description to the project in `project-notes.json`
+   ("en", and "zh" for Chinese), then run `python3 build_projects.py` again.
+4. Commit and push.
+
+Don't edit `projects.html` by hand; it is rebuilt from the photos each time.
+
+## Do not delete
+
+`googlef7c619d9d0870451.html` verifies Google Search Console ownership.

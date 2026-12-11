@@ -102,3 +102,11 @@ with open('gallery-data.json', 'w') as f:
 
 print(f"--- Processed {len(gallery_data)} photos ---")
 print(f"Filters found: {set(item['filter_tag'] for item in gallery_data)}")
+
+# Rebuild projects.html (preview images + page) from the refreshed gallery-data.json
+try:
+    import build_projects
+    build_projects.build()
+except SystemExit as e:
+    print(e)
+    print("gallery-data.json was updated, but projects.html was not rebuilt.")
