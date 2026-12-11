@@ -22,8 +22,8 @@ body.zh .en-block { display: none; } body.zh .zh-block { display: block; }
 
 /* Header */
 .site-header { display: flex; align-items: center; gap: 2rem; padding: 1.1rem var(--gutter); border-bottom: 1px solid var(--stone-100); background: rgba(247,245,241,.92); position: sticky; top: 0; z-index: 50; backdrop-filter: blur(12px); }
-.brand { font-family: var(--font-display); font-size: 1.5rem; font-weight: 400; letter-spacing: .02em; white-space: nowrap; }
-.brand span { color: var(--gold); }
+.brand { display: block; flex-shrink: 0; }
+.brand img { height: 54px; width: auto; mix-blend-mode: multiply; }
 .site-nav { display: flex; gap: 1.8rem; margin-left: auto; list-style: none; flex-wrap: wrap; }
 .site-nav a { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--stone-600); transition: color .2s; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--gold); }
@@ -40,6 +40,13 @@ body.zh .en-block { display: none; } body.zh .zh-block { display: block; }
 .eyebrow::before { content: ''; width: 2rem; height: 1px; background: var(--gold); }
 h1.page-title { font-family: var(--font-display); font-weight: 300; font-size: clamp(2.4rem, 6vw, 4.6rem); line-height: 1.05; max-width: 18ch; }
 body.zh h1.page-title { font-family: var(--font-zh); font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.25; }
+/* Large headline matching the homepage hero ("Stone that defines a space.") */
+h1.page-title.hero-title { font-size: clamp(3rem, 7.5vw, 6.5rem); line-height: 1.0; max-width: 14ch; }
+h1.page-title em { font-style: italic; color: var(--stone-400); }
+body.zh h1.page-title.hero-title { font-size: clamp(2.4rem, 6vw, 4.8rem); line-height: 1.2; }
+body.zh h1.page-title em { font-style: normal; color: var(--stone-400); }
+h1.page-title em { white-space: nowrap; }
+body.zh h1.page-title.hero-title { max-width: 9em; }
 .lede { font-size: 1.1rem; color: var(--stone-600); max-width: 62ch; margin-top: 1.6rem; }
 
 .wrap { max-width: 1200px; margin: 0 auto; padding: 0 var(--gutter); }
@@ -125,7 +132,8 @@ body.zh .project h2 { font-family: var(--font-zh); font-size: 1.4rem; }
 }
 @media (max-width: 520px) {
   .project-photos { grid-template-columns: 1fr 1fr; gap: 6px; }
-  .brand { font-size: 1.25rem; }
+  .brand img { height: 46px; }
+  h1.page-title.hero-title { font-size: clamp(2.6rem, 11vw, 4rem); }
   .nav-cta { padding: .5rem .7rem; font-size: .64rem; letter-spacing: .1em; }
   .lang-btn { padding: .35rem .5rem; }
   .cta-band .btn + .btn { margin-left: 0; margin-top: .6rem; }
