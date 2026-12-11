@@ -211,7 +211,7 @@ TEMPLATE = '''<!DOCTYPE html>
 </head>
 <body>
 <header class="site-header">
-<a class="brand" href="index.html"><img src="assets/img/bb-marble-logo-mark.jpg" width="162" height="119" alt="B&amp;B Marble"/></a>
+<a class="brand" href="index.html"><img src="assets/img/bb-marble-logo.png" width="400" height="400" alt="B&amp;B Marble logo"/></a>
 <ul class="site-nav">
 <li><a href="index.html"><span class="en">Home</span><span class="zh-text">首页</span></a></li>
 <li><a href="projects.html" aria-current="page"><span class="en">Projects</span><span class="zh-text">项目案例</span></a></li>
