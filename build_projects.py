@@ -9,6 +9,8 @@ Needs Pillow:  pip3 install Pillow
 Photos are grouped into one project per city and year. To add a short description
 to a project (material, scope, designer), fill in its "en" (and optionally "zh")
 text in project-notes.json. New projects are added to that file automatically.
+Optional per project: "heading_en"/"heading_zh" replace the automatic heading, and
+"types" (e.g. ["commercial"]) sets which filter buttons show it.
 """
 import html
 import json
@@ -136,6 +138,11 @@ def build():
             title_zh = f"{city_zh}{names_zh}项目" if city != "Bay Area" else f"湾区{names_zh}项目"
 
         note = notes.get(key, {})
+        if note.get("heading_en"):
+            title_en = note["heading_en"]
+            title_zh = note.get("heading_zh") or title_en
+        if note.get("types"):
+            types = set(note["types"])
         note_html = ""
         if note.get("en"):
             note_html += f'<p class="project-note en-block">{esc(note["en"])}</p>'
@@ -165,7 +172,7 @@ def build():
 {chr(10).join(photos_html)}
 </div>
 </article>''')
-        if city != "Bay Area" and not g["commercial"]:
+        if city != "Bay Area" and "commercial" not in types:
             cities.setdefault(city, key)
 
     city_links = " · ".join(f'<a href="#{k}">{esc(c)}</a>' for c, k in sorted(cities.items()))
