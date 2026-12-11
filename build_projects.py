@@ -50,7 +50,7 @@ CITY_ZH = {
     "Long Beach": "长滩", "Los Altos": "洛斯阿尔托斯", "Los Gatos": "洛斯加托斯", "Menlo Park": "门洛帕克",
     "Millbrae": "米尔布雷", "Mountain View": "山景城", "Palo Alto": "帕洛阿尔托", "Pleasanton": "普莱森顿",
     "Portola Valley": "波托拉谷", "Redwood City": "红木城", "San Carlos": "圣卡洛斯", "San Jose": "圣何塞",
-    "Santa Clara": "圣克拉拉", "Saratoga": "萨拉托加", "Sunnyvale": "桑尼维尔", "Bay Area": "湾区",
+    "Santa Clara": "圣克拉拉", "Saratoga": "萨拉托加", "Sunnyvale": "桑尼维尔", "Walnut Creek": "核桃溪", "Walnut Creek Showroom": "核桃溪展厅", "Bay Area": "湾区",
 }
 
 
@@ -127,7 +127,7 @@ def build():
         city_zh = CITY_ZH.get(city, city)
 
         if g["commercial"]:
-            title_en, title_zh = f"{city}: kitchen display and stonework", f"{city}：展厅厨房及石材工程"
+            title_en, title_zh = f"{city}: kitchen display and stonework", f"{CITY_ZH.get(city, city)}：展厅厨房及石材工程"
             title_zh = title_zh.replace("Showroom", "展厅")
         else:
             names_en = [ROOM[r][0] for r in rooms]

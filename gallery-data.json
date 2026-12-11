@@ -1,5 +1,65 @@
 [
     {
+        "location": "Walnut Creek Showroom",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Walnut Creek Showroom-2026_05.jpeg"
+    },
+    {
+        "location": "Walnut Creek Showroom",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Walnut Creek Showroom-2026_04.jpeg"
+    },
+    {
+        "location": "Walnut Creek Showroom",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Walnut Creek Showroom-2026_03.jpeg"
+    },
+    {
+        "location": "Walnut Creek Showroom",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Walnut Creek Showroom-2026_02.jpeg"
+    },
+    {
+        "location": "Walnut Creek Showroom",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Walnut Creek Showroom-2026_01.jpeg"
+    },
+    {
+        "location": "San Jose",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-San Jose-2026_03.jpeg"
+    },
+    {
+        "location": "San Jose",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-San Jose-2026_02.jpeg"
+    },
+    {
+        "location": "San Jose",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-San Jose-2026_01.jpeg"
+    },
+    {
+        "location": "Los Altos",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Los Altos-2026_02.jpeg"
+    },
+    {
+        "location": "Los Altos",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Los Altos-2026_01.jpeg"
+    },
+    {
         "location": "San Carlos",
         "filter_tag": "kitchen",
         "year": "2026",
