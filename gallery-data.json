@@ -1,5 +1,185 @@
 [
     {
+        "location": "Sunnyvale",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Sunnyvale-2026_02.jpeg"
+    },
+    {
+        "location": "Sunnyvale",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Sunnyvale-2026_01.jpeg"
+    },
+    {
+        "location": "San Carlos",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-San Carlos-2026_03.jpeg"
+    },
+    {
+        "location": "San Carlos",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-San Carlos-2026_02.jpeg"
+    },
+    {
+        "location": "San Carlos",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-San Carlos-2026_01.jpeg"
+    },
+    {
+        "location": "Redwood City",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Redwood City-2026_02.jpeg"
+    },
+    {
+        "location": "Redwood City",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Redwood City-2026_01.jpeg"
+    },
+    {
+        "location": "Redwood City",
+        "filter_tag": "bathroom",
+        "year": "2026",
+        "src": "assets/projects/2026/Bathroom-Redwood City-2026_02.jpeg"
+    },
+    {
+        "location": "Redwood City",
+        "filter_tag": "bathroom",
+        "year": "2026",
+        "src": "assets/projects/2026/Bathroom-Redwood City-2026_01.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "other",
+        "year": "2026",
+        "src": "assets/projects/2026/Other-Mountain View-2026_01.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Mountain View-2026_08.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Mountain View-2026_07.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Mountain View-2026_06.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Mountain View-2026_05.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Mountain View-2026_04.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Mountain View-2026_03.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Mountain View-2026_02.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Mountain View-2026_01.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "bathroom",
+        "year": "2026",
+        "src": "assets/projects/2026/Bathroom-Mountain View-2026_02.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "bathroom",
+        "year": "2026",
+        "src": "assets/projects/2026/Bathroom-Mountain View-2026_01.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Cupertino-2026_07.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Cupertino-2026_06.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Cupertino-2026_05.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Cupertino-2026_04.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Cupertino-2026_03.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Cupertino-2026_02.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "src": "assets/projects/2026/Kitchen-Cupertino-2026_01.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "bathroom",
+        "year": "2026",
+        "src": "assets/projects/2026/Bathroom-Cupertino-2026_03.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "bathroom",
+        "year": "2026",
+        "src": "assets/projects/2026/Bathroom-Cupertino-2026_02.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "bathroom",
+        "year": "2026",
+        "src": "assets/projects/2026/Bathroom-Cupertino-2026_01.jpeg"
+    },
+    {
         "location": "Walnut Creek Showroom",
         "filter_tag": "kitchen",
         "year": "2026",
@@ -60,162 +240,6 @@
         "src": "assets/projects/2026/Kitchen-Los Altos-2026_01.jpeg"
     },
     {
-        "location": "San Carlos",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-San Carlos 2026_7062.JPG"
-    },
-    {
-        "location": "San Carlos",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-San Carlos 2026_7026.JPG"
-    },
-    {
-        "location": "San Carlos",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-San Carlos 2026_7025.JPG"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "other",
-        "year": "2026",
-        "src": "assets/projects/2026/Other-Mountain View 2026_185513948.jpeg"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Mountain View 2026_185438742.jpeg"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Mountain View 2026_185427049.jpeg"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Mountain View 2026_185409008.jpeg"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Mountain View 2026_185350917.jpeg"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Mountain View 2026_185343718.jpeg"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Mountain View 2026_003017390.jpeg"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Mountain View 2026_003005464.jpeg"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Mountain View 2026_002955610.jpeg"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "bathroom",
-        "year": "2026",
-        "src": "assets/projects/2026/Bathroom-Mountain View 2026_185544017.jpeg"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "bathroom",
-        "year": "2026",
-        "src": "assets/projects/2026/Bathroom-Mountain View 2026_185527446.jpeg"
-    },
-    {
-        "location": "Sunnyvale",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Sunnyvale 2026_02.jpeg"
-    },
-    {
-        "location": "Sunnyvale",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Sunnyvale 2026_01.jpeg"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Cupertino 2026_09.jpeg"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Cupertino 2026_08.jpeg"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Cupertino 2026_07.jpeg"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "bathroom",
-        "year": "2026",
-        "src": "assets/projects/2026/Bathroom-Cupertino 2026_03.jpeg"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "bathroom",
-        "year": "2026",
-        "src": "assets/projects/2026/Bathroom-Cupertino 2026_01.jpeg"
-    },
-    {
-        "location": "Redwood City",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Redwood City-2026 _4892.JPG"
-    },
-    {
-        "location": "Redwood City",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Redwood City-2026 _4891.JPG"
-    },
-    {
-        "location": "Redwood City",
-        "filter_tag": "bathroom",
-        "year": "2026",
-        "src": "assets/projects/2026/Bathroom-Redwood City-2026 _4894.JPG"
-    },
-    {
-        "location": "Redwood City",
-        "filter_tag": "bathroom",
-        "year": "2026",
-        "src": "assets/projects/2026/Bathroom-Redwood City-2026 _4893.JPG"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "bathroom",
-        "year": "2026",
-        "src": "assets/projects/2026/Bathroom-Cupertino 2026_02.jpeg"
-    },
-    {
         "location": "Fremont",
         "filter_tag": "kitchen",
         "year": "2026",
@@ -226,30 +250,6 @@
         "filter_tag": "kitchen",
         "year": "2026",
         "src": "assets/projects/2026/Kitchen-Fremont-2026_02.jpeg"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Cupertino 2026_06.jpeg"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Cupertino 2026_05.jpeg"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Cupertino 2026_04.jpeg"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Cupertino 2026_03.jpeg"
     },
     {
         "location": "Palo Alto",
