@@ -227,7 +227,7 @@ TEMPLATE = '''<!DOCTYPE html>
 <div class="page-head">
 <div class="eyebrow"><span class="en">Portfolio</span><span class="zh-text">作品集</span></div>
 <h1 class="page-title"><span class="en-block">Stone countertop projects across the Bay Area</span><span class="zh-block">湾区石材台面项目案例</span></h1>
-<p class="lede"><span class="en-block">{{COUNT}} projects and {{PHOTOS}} photos of kitchens, bathrooms, fireplaces and showrooms we have fabricated and installed in marble, quartz, quartzite and porcelain. Click any photo to see it full size.</span><span class="zh-block">我们以大理石、石英石、石英岩及瓷板加工安装的厨房、浴室、壁炉与展厅项目，共 {{COUNT}} 个项目、{{PHOTOS}} 张照片。点击任意照片查看大图。</span></p>
+<p class="lede"><span class="en-block">A selection of kitchens, bathrooms, fireplaces and showrooms we have fabricated and installed in marble, quartz, quartzite and porcelain. Since 1999 we have completed more than 2,000 projects; these are some we have photographed. Click any photo to see it full size.</span><span class="zh-block">精选我们以大理石、石英石、石英岩及瓷板加工安装的厨房、浴室、壁炉与展厅项目。自1999年以来，我们已完成逾2,000个项目，以下为部分有照片记录的案例。点击任意照片查看大图。</span></p>
 <div class="filters">{{FILTERS}}</div>
 <p class="city-index"><span class="en">Cities: </span><span class="zh-text">城市：</span>{{CITIES}}</p>
 </div>
