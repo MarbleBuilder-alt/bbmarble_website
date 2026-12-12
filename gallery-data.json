@@ -1,1712 +1,2018 @@
 [
     {
+        "location": "San Jose",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "job": 2,
+        "src": "assets/projects/2026/Kitchen-San Jose-2026-2_03.jpeg"
+    },
+    {
+        "location": "San Jose",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "job": 2,
+        "src": "assets/projects/2026/Kitchen-San Jose-2026-2_02.jpeg"
+    },
+    {
+        "location": "San Jose",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "job": 2,
+        "src": "assets/projects/2026/Kitchen-San Jose-2026-2_01.jpeg"
+    },
+    {
         "location": "Walnut Creek Showroom",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Walnut Creek Showroom-2026_05.jpeg"
     },
     {
         "location": "Walnut Creek Showroom",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Walnut Creek Showroom-2026_04.jpeg"
     },
     {
         "location": "Walnut Creek Showroom",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Walnut Creek Showroom-2026_03.jpeg"
     },
     {
         "location": "Walnut Creek Showroom",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Walnut Creek Showroom-2026_02.jpeg"
     },
     {
         "location": "Walnut Creek Showroom",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Walnut Creek Showroom-2026_01.jpeg"
     },
     {
         "location": "San Jose",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-San Jose-2026_03.jpeg"
     },
     {
         "location": "San Jose",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-San Jose-2026_02.jpeg"
     },
     {
         "location": "San Jose",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-San Jose-2026_01.jpeg"
     },
     {
         "location": "Los Altos",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Los Altos-2026_02.jpeg"
     },
     {
         "location": "Los Altos",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Los Altos-2026_01.jpeg"
     },
     {
         "location": "San Carlos",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-San Carlos-2026_03.jpeg"
     },
     {
         "location": "San Carlos",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-San Carlos-2026_02.jpeg"
     },
     {
         "location": "San Carlos",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-San Carlos-2026_01.jpeg"
     },
     {
         "location": "Mountain View",
         "filter_tag": "other",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Other-Mountain View-2026_01.jpeg"
     },
     {
         "location": "Mountain View",
         "filter_tag": "kitchen",
         "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Mountain View-2026_08.jpeg"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Mountain View-2026_07.jpeg"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "kitchen",
-        "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Mountain View-2026_06.jpeg"
-    },
-    {
-        "location": "Mountain View",
-        "filter_tag": "kitchen",
-        "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Mountain View-2026_05.jpeg"
     },
     {
         "location": "Mountain View",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Mountain View-2026_04.jpeg"
     },
     {
         "location": "Mountain View",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Mountain View-2026_03.jpeg"
     },
     {
         "location": "Mountain View",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Mountain View-2026_02.jpeg"
     },
     {
         "location": "Mountain View",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Mountain View-2026_01.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "job": 2,
+        "src": "assets/projects/2026/Kitchen-Mountain View-2026-2_03.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "job": 2,
+        "src": "assets/projects/2026/Kitchen-Mountain View-2026-2_02.jpeg"
+    },
+    {
+        "location": "Mountain View",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "job": 2,
+        "src": "assets/projects/2026/Kitchen-Mountain View-2026-2_01.jpeg"
     },
     {
         "location": "Mountain View",
         "filter_tag": "bathroom",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Bathroom-Mountain View-2026_02.jpeg"
     },
     {
         "location": "Mountain View",
         "filter_tag": "bathroom",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Bathroom-Mountain View-2026_01.jpeg"
     },
     {
         "location": "Sunnyvale",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Sunnyvale-2026_02.jpeg"
     },
     {
         "location": "Sunnyvale",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Sunnyvale-2026_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Cupertino-2026_07.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Cupertino-2026_06.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Cupertino-2026_05.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Bathroom-Cupertino-2026_03.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Bathroom-Cupertino-2026_01.jpeg"
     },
     {
         "location": "Redwood City",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Redwood City-2026_02.jpeg"
     },
     {
         "location": "Redwood City",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Redwood City-2026_01.jpeg"
     },
     {
         "location": "Redwood City",
         "filter_tag": "bathroom",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Bathroom-Redwood City-2026_02.jpeg"
     },
     {
         "location": "Redwood City",
         "filter_tag": "bathroom",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Bathroom-Redwood City-2026_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Bathroom-Cupertino-2026_02.jpeg"
     },
     {
         "location": "Fremont",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Fremont-2026_02.jpeg"
     },
     {
         "location": "Fremont",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Fremont-2026_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Cupertino-2026_04.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Cupertino-2026_03.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Cupertino-2026_02.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2026",
+        "job": 1,
         "src": "assets/projects/2026/Kitchen-Cupertino-2026_01.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "other",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Other-Palo Alto-2025_03.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "other",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Other-Palo Alto-2025_02.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "other",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Other-Palo Alto-2025_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "other",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Other-Cupertino-2025_01.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Kitchen-Saratoga-2025_01.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "fireplace",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Fireplace-Saratoga-2025_01.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Kitchen-Menlo Park-2025_08.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Kitchen-Menlo Park-2025_07.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Kitchen-Menlo Park-2025_06.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Kitchen-Menlo Park-2025_05.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Kitchen-Menlo Park-2025_04.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Kitchen-Menlo Park-2025_03.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Kitchen-Menlo Park-2025_02.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Kitchen-Menlo Park-2025_01.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "bathroom",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Bathroom-Menlo Park-2025_04.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "bathroom",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Bathroom-Menlo Park-2025_03.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "bathroom",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Bathroom-Menlo Park-2025_02.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "bathroom",
         "year": "2025",
+        "job": 1,
         "src": "assets/projects/2025/Bathroom-Menlo Park-2025_01.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Santa Clara-2024_10.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Santa Clara-2024_09.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Santa Clara-2024_08.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Santa Clara-2024_07.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Santa Clara-2024_06.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Santa Clara-2024_05.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Santa Clara-2024_04.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Santa Clara-2024_03.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Santa Clara-2024_02.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Santa Clara-2024_01.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "fireplace",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Fireplace-Santa Clara-2024_01.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "bathroom",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Bathroom-Santa Clara-2024_02.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "bathroom",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Bathroom-Santa Clara-2024_01.jpeg"
     },
     {
         "location": "San Jose Showroom",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen- San Jose showroom-2024_04.jpeg"
     },
     {
         "location": "San Jose Showroom",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen- San Jose showroom-2024_03.jpeg"
     },
     {
         "location": "San Jose Showroom",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen- San Jose showroom-2024_02.jpeg"
     },
     {
         "location": "San Jose Showroom",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen- San Jose showroom-2024_01.jpeg"
     },
     {
         "location": "San Jose",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-San Jose-2024_03.jpeg"
     },
     {
         "location": "San Jose",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-San Jose-2024_02.jpeg"
     },
     {
         "location": "San Jose",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-San Jose-2024_01.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Palo Alto-2024_04.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Palo Alto-2024_03.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Palo Alto-2024_02.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Palo Alto-2024_01.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "laundry",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Laundry-Millbrae-2024_01.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_12.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_11.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_10.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_09.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_08.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_07.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_06.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_05.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_04.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_03.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_02.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_01.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "fireplace",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Fireplace-Millbrae-2024_01.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "bathroom",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Bathroom-Millbrae-2024_03.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "bathroom",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Bathroom-Millbrae-2024_02.jpeg"
     },
     {
         "location": "Millbrae",
         "filter_tag": "bathroom",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Bathroom-Millbrae-2024_01.jpeg"
     },
     {
         "location": "Los Gatos",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Los Gatos-2024_03.jpeg"
     },
     {
         "location": "Los Gatos",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Los Gatos-2024_02.jpeg"
     },
     {
         "location": "Los Gatos",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Los Gatos-2024_01.jpeg"
     },
     {
         "location": "Hillsborough",
         "filter_tag": "bathroom",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Bathroom-Hillsborough-2024_02.jpeg"
     },
     {
         "location": "Hillsborough",
         "filter_tag": "bathroom",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Bathroom-Hillsborough-2024_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Cupertino-2024_06.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Cupertino-2024_05.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Cupertino-2024_04.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Cupertino-2024_03.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Cupertino-2024_02.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Kitchen-Cupertino-2024_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Bathroom-Cupertino-2024_04.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Bathroom-Cupertino-2024_03.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Bathroom-Cupertino-2024_02.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2024",
+        "job": 1,
         "src": "assets/projects/2024/Bathroom-Cupertino-2024_01.jpeg"
     },
     {
         "location": "Valore Showroom",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Valore Showroom-2023_04.jpeg"
     },
     {
         "location": "Valore Showroom",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Valore Showroom-2023_03.jpeg"
     },
     {
         "location": "Valore Showroom",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Valore Showroom-2023_02.jpeg"
     },
     {
         "location": "Valore Showroom",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Valore Showroom-2023_01.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Saratoga-2023_05.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Saratoga-2023_04.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Saratoga-2023_03.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Saratoga-2023_02.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Saratoga-2023_01.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "fireplace",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Fireplace-Saratoga-2023_02.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "fireplace",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Fireplace-Saratoga-2023_01.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "bathroom",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Bathroom-Saratoga-2023_05.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "bathroom",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Bathroom-Saratoga-2023_04.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "bathroom",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Bathroom-Saratoga-2023_03.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "bathroom",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Bathroom-Saratoga-2023_02.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "bathroom",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Bathroom-Saratoga-2023_01.jpeg"
     },
     {
         "location": "San Jose",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-San Jose-2023_02.jpeg"
     },
     {
         "location": "San Jose",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-San Jose-2023_01.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Palo Alto-2023_08.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Palo Alto-2023_07.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Palo Alto-2023_06.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Palo Alto-2023_05.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Palo Alto-2023_04.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Palo Alto-2023_03.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Palo Alto-2023_02.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Palo Alto-2023_01.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "bathroom",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Bathroom-Palo Alto-2023_03.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "bathroom",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Bathroom-Palo Alto-2023_02.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "bathroom",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Bathroom-Palo Alto-2023_01.jpeg"
     },
     {
         "location": "Mountain View",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Mountain View-2023_02.jpeg"
     },
     {
         "location": "Mountain View",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Mountain View-2023_01.jpeg"
     },
     {
         "location": "Los Altos",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Los Altos-2023_02.jpeg"
     },
     {
         "location": "Los Altos",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Los Altos-2023_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Cupertino-2023_04.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Cupertino-2023_03.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Cupertino-2023_02.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2023",
+        "job": 1,
         "src": "assets/projects/2023/Kitchen-Cupertino-2023_01.jpeg"
     },
     {
         "location": "Redwood City",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Redwood City-2022_06.jpeg"
     },
     {
         "location": "Redwood City",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Redwood City-2022_05.jpeg"
     },
     {
         "location": "Redwood City",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Redwood City-2022_04.jpeg"
     },
     {
         "location": "Redwood City",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Redwood City-2022_03.jpeg"
     },
     {
         "location": "Redwood City",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Redwood City-2022_02.jpeg"
     },
     {
         "location": "Redwood City",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Redwood City-2022_01.jpeg"
     },
     {
         "location": "Portola Valley",
         "filter_tag": "bathroom",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Bathroom-Portola Valley-2022_02.jpeg"
     },
     {
         "location": "Portola Valley",
         "filter_tag": "bathroom",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Bathroom-Portola Valley-2022_01.jpeg"
     },
     {
         "location": "Pleasanton",
         "filter_tag": "laundry",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Laundry-Pleasanton-2022_01.jpeg"
     },
     {
         "location": "Pleasanton",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Pleasanton-2022_08.jpeg"
     },
     {
         "location": "Pleasanton",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Pleasanton-2022_07.jpeg"
     },
     {
         "location": "Pleasanton",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Pleasanton-2022_06.jpeg"
     },
     {
         "location": "Pleasanton",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Pleasanton-2022_05.jpeg"
     },
     {
         "location": "Pleasanton",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Pleasanton-2022_04.jpeg"
     },
     {
         "location": "Pleasanton",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Pleasanton-2022_03.jpeg"
     },
     {
         "location": "Pleasanton",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Pleasanton-2022_02.jpeg"
     },
     {
         "location": "Pleasanton",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Pleasanton-2022_01.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "other",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Other-Menlo Park-2022_01.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Menlo Park-2022_08.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Menlo Park-2022_07.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Menlo Park-2022_06.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Menlo Park-2022_05.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Menlo Park-2022_04.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Menlo Park-2022_03.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Menlo Park-2022_02.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Menlo Park-2022_01.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "bathroom",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Bathroom-Menlo Park-2022_03.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "bathroom",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Bathroom-Menlo Park-2022_02.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "bathroom",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Bathroom-Menlo Park-2022_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "other",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Other-Cupertino-2022_02.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "other",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Other-Cupertino-2022_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Cupertino-2022_03.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Cupertino-2022_02.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Kitchen-Cupertino-2022_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Bathroom-Cupertino-2022_02.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2022",
+        "job": 1,
         "src": "assets/projects/2022/Bathroom-Cupertino-2022_01.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Bay Area-2021_05.jpeg"
     },
     {
         "location": "Long Beach",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Long Beach-2021_02.jpeg"
     },
     {
         "location": "Long Beach",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Long Beach-2021_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Cupertino-2021_03.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Cupertino-2021_02.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Bay Area-2021_08.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Bay Area-2021_07.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Bay Area-2021_06.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Bay Area-2021_04.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Bay Area-2021_03.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Bay Area-2021_01.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_13.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_12.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_11.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_10.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_09.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_08.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_07.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_06.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_05.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_04.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_03.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_02.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_01.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "bathroom",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Bathroom-Saratoga-2021_02.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "bathroom",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Bathroom-Saratoga-2021_01.jpeg"
     },
     {
         "location": "San Jose",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-San Jose-2021_04.jpeg"
     },
     {
         "location": "San Jose",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-San Jose-2021_03.jpeg"
     },
     {
         "location": "San Jose",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-San Jose-2021_02.jpeg"
     },
     {
         "location": "San Jose",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-San Jose-2021_01.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Menlo Park-2021_07.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Menlo Park-2021_06.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Menlo Park-2021_05.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Menlo Park-2021_04.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Menlo Park-2021_03.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Menlo Park-2021_02.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Menlo Park-2021_01.jpeg"
     },
     {
         "location": "Menlo Park",
         "filter_tag": "bathroom",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Bathroom-Menlo Park-2021_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "laundry",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Laundry-Cupertino-2021_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Cupertino-2021_07.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Cupertino-2021_06.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Cupertino-2021_05.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Cupertino-2021_04.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Cupertino-2021_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "fireplace",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Fireplace-Cupertino-2021_02.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "fireplace",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Fireplace-Cupertino-2021_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Bathroom-Cupertino-2021_08.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Bathroom-Cupertino-2021_07.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Bathroom-Cupertino-2021_06.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Bathroom-Cupertino-2021_05.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Bathroom-Cupertino-2021_04.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Bathroom-Cupertino-2021_03.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Bathroom-Cupertino-2021_02.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "bathroom",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Bathroom-Cupertino-2021_01.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Bay Area-2021_11.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Bay Area-2021_10.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Bay Area-2021_09.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
+        "job": 1,
         "src": "assets/projects/2021/Kitchen-Bay Area-2021_02.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2020",
+        "job": 1,
         "src": "assets/projects/2020/Kitchen-Bay Area-2020_10.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2020",
+        "job": 1,
         "src": "assets/projects/2020/Kitchen-Bay Area-2020_08.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2020",
+        "job": 1,
         "src": "assets/projects/2020/Kitchen-Bay Area-2020_06.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2020",
+        "job": 1,
         "src": "assets/projects/2020/Kitchen-Bay Area-2020_05.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2020",
+        "job": 1,
         "src": "assets/projects/2020/Kitchen-Bay Area-2020_01.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2020",
+        "job": 1,
         "src": "assets/projects/2020/Kitchen-Bay Area-2020_09.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2020",
+        "job": 1,
         "src": "assets/projects/2020/Kitchen-Bay Area-2020_07.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2020",
+        "job": 1,
         "src": "assets/projects/2020/Kitchen-Bay Area-2020_04.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2020",
+        "job": 1,
         "src": "assets/projects/2020/Kitchen-Bay Area-2020_03.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2020",
+        "job": 1,
         "src": "assets/projects/2020/Kitchen-Bay Area-2020_02.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "bathroom",
         "year": "2020",
+        "job": 1,
         "src": "assets/projects/2020/Bathroom-Bay Area-2020_01.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2019",
+        "job": 1,
         "src": "assets/projects/2019/Kitchen-Bay Area-2019_01.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2019",
+        "job": 1,
         "src": "assets/projects/2019/Kitchen-Bay Area-2019_02.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2018",
+        "job": 1,
         "src": "assets/projects/2018/Kitchen-Bay Area-2018_04.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2018",
+        "job": 1,
         "src": "assets/projects/2018/Kitchen-Bay Area-2018_03.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2018",
+        "job": 1,
         "src": "assets/projects/2018/Kitchen-Bay Area-2018_02.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2018",
+        "job": 1,
         "src": "assets/projects/2018/Kitchen-Bay Area-2018_01.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "bathroom",
         "year": "2018",
+        "job": 1,
         "src": "assets/projects/2018/Bathroom-Bay Area-2018_01.jpeg"
     },
     {
         "location": "Showroom",
         "filter_tag": "kitchen",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Kitchen-Showroom_05.jpeg"
     },
     {
         "location": "Showroom",
         "filter_tag": "kitchen",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Kitchen-Showroom_04.jpeg"
     },
     {
         "location": "Showroom",
         "filter_tag": "kitchen",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Kitchen-Showroom_03.jpeg"
     },
     {
         "location": "Showroom",
         "filter_tag": "kitchen",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Kitchen-Showroom_02.jpeg"
     },
     {
         "location": "Showroom",
         "filter_tag": "kitchen",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Kitchen-Showroom_01.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "outdoor",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Outdoor-Bay Area_06.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "outdoor",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Outdoor-Bay Area_05.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "outdoor",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Outdoor-Bay Area_04.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "outdoor",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Outdoor-Bay Area_03.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "outdoor",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Outdoor-Bay Area_02.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "outdoor",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Outdoor-Bay Area_01.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Kitchen-Bay Area_01.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "fireplace",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Fireplace-Bay Area_08.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "fireplace",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Fireplace-Bay Area_07.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "fireplace",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Fireplace-Bay Area_06.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "fireplace",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Fireplace-Bay Area_05.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "fireplace",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Fireplace-Bay Area_04.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "fireplace",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Fireplace-Bay Area_03.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "fireplace",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Fireplace-Bay Area_02.jpeg"
     },
     {
         "location": "Bay Area",
         "filter_tag": "fireplace",
         "year": "Before",
+        "job": 1,
         "src": "assets/projects/Archive/Fireplace-Bay Area_01.jpeg"
     }
 ]
