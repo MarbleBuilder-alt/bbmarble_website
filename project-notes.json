@@ -54,8 +54,8 @@
     "en": "",
     "zh": ""
   },
-  "showroom-2024": {
-    "title": "Showroom 2024",
+  "showroom-before": {
+    "title": "Showroom before 2018",
     "en": "",
     "zh": ""
   },
@@ -74,8 +74,8 @@
     "en": "",
     "zh": ""
   },
-  "bay-area-2024": {
-    "title": "Bay Area 2024",
+  "bay-area-before": {
+    "title": "Bay Area before 2018",
     "en": "",
     "zh": ""
   },
@@ -101,11 +101,6 @@
   },
   "cupertino-2024": {
     "title": "Cupertino 2024",
-    "en": "",
-    "zh": ""
-  },
-  "atherton-2024": {
-    "title": "Atherton 2024",
     "en": "",
     "zh": ""
   },
@@ -194,11 +189,6 @@
     "en": "",
     "zh": ""
   },
-  "mountain-view-2021": {
-    "title": "Mountain View 2021",
-    "en": "",
-    "zh": ""
-  },
   "menlo-park-2021": {
     "title": "Menlo Park 2021",
     "en": "",
@@ -216,6 +206,21 @@
   },
   "bay-area-2018": {
     "title": "Bay Area 2018",
+    "en": "",
+    "zh": ""
+  },
+  "walnut-creek-showroom-2026": {
+    "title": "Walnut Creek Showroom 2026",
+    "en": "",
+    "zh": ""
+  },
+  "san-jose-2026": {
+    "title": "San Jose 2026",
+    "en": "",
+    "zh": ""
+  },
+  "los-altos-2026": {
+    "title": "Los Altos 2026",
     "en": "",
     "zh": ""
   }

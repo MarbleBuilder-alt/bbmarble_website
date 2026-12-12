@@ -50,7 +50,7 @@ CITY_ZH = {
     "Long Beach": "长滩", "Los Altos": "洛斯阿尔托斯", "Los Gatos": "洛斯加托斯", "Menlo Park": "门洛帕克",
     "Millbrae": "米尔布雷", "Mountain View": "山景城", "Palo Alto": "帕洛阿尔托", "Pleasanton": "普莱森顿",
     "Portola Valley": "波托拉谷", "Redwood City": "红木城", "San Carlos": "圣卡洛斯", "San Jose": "圣何塞",
-    "Santa Clara": "圣克拉拉", "Saratoga": "萨拉托加", "Sunnyvale": "桑尼维尔", "Bay Area": "湾区",
+    "Santa Clara": "圣克拉拉", "Saratoga": "萨拉托加", "Sunnyvale": "桑尼维尔", "Walnut Creek": "核桃溪", "Walnut Creek Showroom": "核桃溪展厅", "Bay Area": "湾区",
 }
 
 
@@ -102,16 +102,30 @@ def build():
         g = groups.setdefault(key, {"city": city, "year": item["year"], "commercial": commercial, "photos": []})
         g["photos"].append(item)
 
+    # Within each project show rooms in a fixed order: kitchen first, then bathroom,
+    # fireplace, laundry, outdoor, other. Photos keep their existing order within a room.
+    room_order = list(ROOM)
+    for g in groups.values():
+        g["photos"].sort(key=lambda p: room_order.index(p["filter_tag"]) if p["filter_tag"] in room_order else len(room_order))
+
     notes = {}
     if os.path.exists(NOTES_FILE):
         notes = json.load(open(NOTES_FILE))
     for key, g in groups.items():
-        notes.setdefault(key, {"title": f"{g['city']} {g['year']}", "en": "", "zh": ""})
+        notes.setdefault(key, {"title": f"{g['city']} {g['year'] if g['year'].isdigit() else 'before ' + min(y for y in [x['year'] for x in groups.values()] if y.isdigit())}", "en": "", "zh": ""})
     json.dump(notes, open(NOTES_FILE, "w"), indent=2, ensure_ascii=False)
+
+    # Photos with no known year (Archive folder) are labelled "Before <first year>" and listed last.
+    years = [g["year"] for g in groups.values() if g["year"].isdigit()]
+    first_year = min(years) if years else ""
+    def year_labels(year):
+        if year.isdigit():
+            return year, year, year, year
+        return f"before {first_year}", f"Before {first_year}", f"{first_year}年以前", f"{first_year}年以前"
 
     sections, cities = [], OrderedDict()
     total = 0
-    for key, g in sorted(groups.items(), key=lambda kv: (kv[1]["year"], kv[1]["city"] != "Bay Area"), reverse=True):
+    for key, g in sorted(groups.items(), key=lambda kv: (kv[1]["year"] if kv[1]["year"].isdigit() else "0000", kv[1]["city"] != "Bay Area"), reverse=True):
         rooms = []
         for p in g["photos"]:
             if p["filter_tag"] not in rooms:
@@ -125,9 +139,10 @@ def build():
             types.add("outdoor")
         city, year = g["city"], g["year"]
         city_zh = CITY_ZH.get(city, city)
+        y_in, y_label, y_zh, y_zh_meta = year_labels(year)
 
         if g["commercial"]:
-            title_en, title_zh = f"{city}: kitchen display and stonework", f"{city}：展厅厨房及石材工程"
+            title_en, title_zh = f"{city}: kitchen display and stonework", f"{CITY_ZH.get(city, city)}：展厅厨房及石材工程"
             title_zh = title_zh.replace("Showroom", "展厅")
         else:
             names_en = [ROOM[r][0] for r in rooms]
@@ -153,19 +168,19 @@ def build():
             thumb, w, h = make_thumb(p["src"])
             room_en = ROOM.get(p["filter_tag"], ROOM["other"])[0]
             place = "the Bay Area" if city == "Bay Area" else city
-            alt = f"{room_en} stone countertop project in {place}, {year}, photo {i}"
+            alt = f"{room_en} stone countertop project in {place}, {y_in}, photo {i}"
             if g["commercial"]:
-                alt = f"Stone countertop installation at {city}, {year}, photo {i}"
+                alt = f"Stone countertop installation at {city}, {y_in}, photo {i}"
             photos_html.append(
-                f'<a href="{quote(p["src"])}" data-cap="{esc(title_en)} · {year}">'
+                f'<a href="{quote(p["src"])}" data-cap="{esc(title_en)} · {y_label}">'
                 f'<img src="{thumb}" width="{w}" height="{h}" alt="{esc(alt)}" loading="lazy" decoding="async"></a>')
             total += 1
 
         n = len(g["photos"])
         sections.append(f'''<article class="project" id="{key}" data-types="{' '.join(sorted(types))}">
 <div class="project-head">
-<h2><span class="en">{esc(title_en)}, {year}</span><span class="zh-text">{esc(title_zh)}（{year}）</span></h2>
-<div class="project-meta"><span class="en">{year} · {n} photo{'s' if n != 1 else ''}</span><span class="zh-text">{year} · {n} 张照片</span></div>
+<h2><span class="en">{esc(title_en)}, {y_in}</span><span class="zh-text">{esc(title_zh)}（{y_zh}）</span></h2>
+<div class="project-meta"><span class="en">{y_label} · {n} photo{'s' if n != 1 else ''}</span><span class="zh-text">{y_zh_meta} · {n} 张照片</span></div>
 </div>
 {note_html}
 <div class="project-photos">
