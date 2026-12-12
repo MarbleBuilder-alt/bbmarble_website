@@ -98,8 +98,10 @@ def build():
     groups = OrderedDict()
     for item in data:
         city, commercial = classify(item)
-        key = slugify(f"{city}-{item['year']}")
-        g = groups.setdefault(key, {"city": city, "year": item["year"], "commercial": commercial, "photos": []})
+        job = int(item.get("job", 1))
+        # A second (third…) job in the same city and year gets its own project: key "san-jose-2026-2"
+        key = slugify(f"{city}-{item['year']}") + (f"-{job}" if job > 1 else "")
+        g = groups.setdefault(key, {"city": city, "year": item["year"], "job": job, "commercial": commercial, "photos": []})
         g["photos"].append(item)
 
     # Within each project show rooms in a fixed order: kitchen first, then bathroom,

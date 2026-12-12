@@ -27,7 +27,10 @@ for root, dirs, files in os.walk(base_dir):
         continue
     for filename in files:
         if filename.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
-            
+            # Skip copies macOS/iCloud makes on a sync conflict, e.g. "Kitchen-Cupertino-2026_01 2.jpeg"
+            if re.search(r' \d+\.[A-Za-z]+$', filename):
+                continue
+
             clean_name = filename.lower().replace('.jpeg', '').replace('.jpg', '').replace('.png', '')
             
             # Default values
@@ -46,6 +49,11 @@ for root, dirs, files in os.walk(base_dir):
             found_year = next((p for p in parts if p.isdigit() and len(p) == 4), year_tag)
             year_tag = found_year
 
+            # 2b. Job number: a second job in the same city and year is named with
+            # its number after the year, e.g. Kitchen-San Jose-2026-2_01.jpeg (default job 1)
+            job_match = re.search(r'-' + re.escape(year_tag) + r'-(\d+)_\d+$', clean_name) if year_tag.isdigit() else None
+            job = int(job_match.group(1)) if job_match else 1
+
             # 3. Extract Location (The part between Room and Year)
             loc_step = clean_name.replace(filter_tag, '').replace(year_tag, '')
             for i in range(10): loc_step = loc_step.replace(str(i), '')
@@ -59,6 +67,7 @@ for root, dirs, files in os.walk(base_dir):
                 "location": detected_loc,
                 "filter_tag": filter_tag,
                 "year": year_tag,
+                "job": job,
                 "src": relative_src
             })
 
