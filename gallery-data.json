@@ -585,20 +585,6 @@
         "filter_tag": "kitchen",
         "year": "2024",
         "job": 1,
-        "src": "assets/projects/2024/Kitchen-Palo Alto-2024_04.jpeg"
-    },
-    {
-        "location": "Palo Alto",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "job": 1,
-        "src": "assets/projects/2024/Kitchen-Palo Alto-2024_03.jpeg"
-    },
-    {
-        "location": "Palo Alto",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "job": 1,
         "src": "assets/projects/2024/Kitchen-Palo Alto-2024_02.jpeg"
     },
     {
@@ -607,6 +593,20 @@
         "year": "2024",
         "job": 1,
         "src": "assets/projects/2024/Kitchen-Palo Alto-2024_01.jpeg"
+    },
+    {
+        "location": "Palo Alto",
+        "filter_tag": "kitchen",
+        "year": "2024",
+        "job": 2,
+        "src": "assets/projects/2024/Kitchen-Palo Alto-2024-2_02.jpeg"
+    },
+    {
+        "location": "Palo Alto",
+        "filter_tag": "kitchen",
+        "year": "2024",
+        "job": 2,
+        "src": "assets/projects/2024/Kitchen-Palo Alto-2024-2_01.jpeg"
     },
     {
         "location": "Millbrae",
@@ -767,20 +767,6 @@
         "filter_tag": "kitchen",
         "year": "2024",
         "job": 1,
-        "src": "assets/projects/2024/Kitchen-Cupertino-2024_06.jpeg"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "job": 1,
-        "src": "assets/projects/2024/Kitchen-Cupertino-2024_05.jpeg"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "job": 1,
         "src": "assets/projects/2024/Kitchen-Cupertino-2024_04.jpeg"
     },
     {
@@ -803,6 +789,20 @@
         "year": "2024",
         "job": 1,
         "src": "assets/projects/2024/Kitchen-Cupertino-2024_01.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "kitchen",
+        "year": "2024",
+        "job": 2,
+        "src": "assets/projects/2024/Kitchen-Cupertino-2024-2_02.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "kitchen",
+        "year": "2024",
+        "job": 2,
+        "src": "assets/projects/2024/Kitchen-Cupertino-2024-2_01.jpeg"
     },
     {
         "location": "Cupertino",
@@ -865,20 +865,6 @@
         "filter_tag": "kitchen",
         "year": "2023",
         "job": 1,
-        "src": "assets/projects/2023/Kitchen-Saratoga-2023_05.jpeg"
-    },
-    {
-        "location": "Saratoga",
-        "filter_tag": "kitchen",
-        "year": "2023",
-        "job": 1,
-        "src": "assets/projects/2023/Kitchen-Saratoga-2023_04.jpeg"
-    },
-    {
-        "location": "Saratoga",
-        "filter_tag": "kitchen",
-        "year": "2023",
-        "job": 1,
         "src": "assets/projects/2023/Kitchen-Saratoga-2023_03.jpeg"
     },
     {
@@ -897,10 +883,17 @@
     },
     {
         "location": "Saratoga",
-        "filter_tag": "fireplace",
+        "filter_tag": "kitchen",
         "year": "2023",
-        "job": 1,
-        "src": "assets/projects/2023/Fireplace-Saratoga-2023_02.jpeg"
+        "job": 2,
+        "src": "assets/projects/2023/Kitchen-Saratoga-2023-2_02.jpeg"
+    },
+    {
+        "location": "Saratoga",
+        "filter_tag": "kitchen",
+        "year": "2023",
+        "job": 2,
+        "src": "assets/projects/2023/Kitchen-Saratoga-2023-2_01.jpeg"
     },
     {
         "location": "Saratoga",
@@ -911,17 +904,10 @@
     },
     {
         "location": "Saratoga",
-        "filter_tag": "bathroom",
+        "filter_tag": "fireplace",
         "year": "2023",
-        "job": 1,
-        "src": "assets/projects/2023/Bathroom-Saratoga-2023_05.jpeg"
-    },
-    {
-        "location": "Saratoga",
-        "filter_tag": "bathroom",
-        "year": "2023",
-        "job": 1,
-        "src": "assets/projects/2023/Bathroom-Saratoga-2023_04.jpeg"
+        "job": 2,
+        "src": "assets/projects/2023/Fireplace-Saratoga-2023-2_01.jpeg"
     },
     {
         "location": "Saratoga",
@@ -945,6 +931,20 @@
         "src": "assets/projects/2023/Bathroom-Saratoga-2023_01.jpeg"
     },
     {
+        "location": "Saratoga",
+        "filter_tag": "bathroom",
+        "year": "2023",
+        "job": 2,
+        "src": "assets/projects/2023/Bathroom-Saratoga-2023-2_02.jpeg"
+    },
+    {
+        "location": "Saratoga",
+        "filter_tag": "bathroom",
+        "year": "2023",
+        "job": 2,
+        "src": "assets/projects/2023/Bathroom-Saratoga-2023-2_01.jpeg"
+    },
+    {
         "location": "San Jose",
         "filter_tag": "kitchen",
         "year": "2023",
@@ -957,27 +957,6 @@
         "year": "2023",
         "job": 1,
         "src": "assets/projects/2023/Kitchen-San Jose-2023_01.jpeg"
-    },
-    {
-        "location": "Palo Alto",
-        "filter_tag": "kitchen",
-        "year": "2023",
-        "job": 1,
-        "src": "assets/projects/2023/Kitchen-Palo Alto-2023_08.jpeg"
-    },
-    {
-        "location": "Palo Alto",
-        "filter_tag": "kitchen",
-        "year": "2023",
-        "job": 1,
-        "src": "assets/projects/2023/Kitchen-Palo Alto-2023_07.jpeg"
-    },
-    {
-        "location": "Palo Alto",
-        "filter_tag": "kitchen",
-        "year": "2023",
-        "job": 1,
-        "src": "assets/projects/2023/Kitchen-Palo Alto-2023_06.jpeg"
     },
     {
         "location": "Palo Alto",
@@ -1016,24 +995,45 @@
     },
     {
         "location": "Palo Alto",
-        "filter_tag": "bathroom",
+        "filter_tag": "kitchen",
         "year": "2023",
-        "job": 1,
-        "src": "assets/projects/2023/Bathroom-Palo Alto-2023_03.jpeg"
+        "job": 2,
+        "src": "assets/projects/2023/Kitchen-Palo Alto-2023-2_03.jpeg"
+    },
+    {
+        "location": "Palo Alto",
+        "filter_tag": "kitchen",
+        "year": "2023",
+        "job": 2,
+        "src": "assets/projects/2023/Kitchen-Palo Alto-2023-2_02.jpeg"
+    },
+    {
+        "location": "Palo Alto",
+        "filter_tag": "kitchen",
+        "year": "2023",
+        "job": 2,
+        "src": "assets/projects/2023/Kitchen-Palo Alto-2023-2_01.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "bathroom",
         "year": "2023",
-        "job": 1,
-        "src": "assets/projects/2023/Bathroom-Palo Alto-2023_02.jpeg"
+        "job": 2,
+        "src": "assets/projects/2023/Bathroom-Palo Alto-2023-2_03.jpeg"
     },
     {
         "location": "Palo Alto",
         "filter_tag": "bathroom",
         "year": "2023",
-        "job": 1,
-        "src": "assets/projects/2023/Bathroom-Palo Alto-2023_01.jpeg"
+        "job": 2,
+        "src": "assets/projects/2023/Bathroom-Palo Alto-2023-2_02.jpeg"
+    },
+    {
+        "location": "Palo Alto",
+        "filter_tag": "bathroom",
+        "year": "2023",
+        "job": 2,
+        "src": "assets/projects/2023/Bathroom-Palo Alto-2023-2_01.jpeg"
     },
     {
         "location": "Mountain View",
@@ -1425,34 +1425,6 @@
         "filter_tag": "kitchen",
         "year": "2021",
         "job": 1,
-        "src": "assets/projects/2021/Kitchen-Saratoga-2021_13.jpeg"
-    },
-    {
-        "location": "Saratoga",
-        "filter_tag": "kitchen",
-        "year": "2021",
-        "job": 1,
-        "src": "assets/projects/2021/Kitchen-Saratoga-2021_12.jpeg"
-    },
-    {
-        "location": "Saratoga",
-        "filter_tag": "kitchen",
-        "year": "2021",
-        "job": 1,
-        "src": "assets/projects/2021/Kitchen-Saratoga-2021_11.jpeg"
-    },
-    {
-        "location": "Saratoga",
-        "filter_tag": "kitchen",
-        "year": "2021",
-        "job": 1,
-        "src": "assets/projects/2021/Kitchen-Saratoga-2021_10.jpeg"
-    },
-    {
-        "location": "Saratoga",
-        "filter_tag": "kitchen",
-        "year": "2021",
-        "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_09.jpeg"
     },
     {
@@ -1510,6 +1482,34 @@
         "year": "2021",
         "job": 1,
         "src": "assets/projects/2021/Kitchen-Saratoga-2021_01.jpeg"
+    },
+    {
+        "location": "Saratoga",
+        "filter_tag": "kitchen",
+        "year": "2021",
+        "job": 2,
+        "src": "assets/projects/2021/Kitchen-Saratoga-2021-2_04.jpeg"
+    },
+    {
+        "location": "Saratoga",
+        "filter_tag": "kitchen",
+        "year": "2021",
+        "job": 2,
+        "src": "assets/projects/2021/Kitchen-Saratoga-2021-2_03.jpeg"
+    },
+    {
+        "location": "Saratoga",
+        "filter_tag": "kitchen",
+        "year": "2021",
+        "job": 2,
+        "src": "assets/projects/2021/Kitchen-Saratoga-2021-2_02.jpeg"
+    },
+    {
+        "location": "Saratoga",
+        "filter_tag": "kitchen",
+        "year": "2021",
+        "job": 2,
+        "src": "assets/projects/2021/Kitchen-Saratoga-2021-2_01.jpeg"
     },
     {
         "location": "Saratoga",
