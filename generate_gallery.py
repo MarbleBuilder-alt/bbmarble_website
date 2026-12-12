@@ -69,23 +69,35 @@ for root, dirs, files in os.walk(base_dir):
 import subprocess, time
 
 def get_added_dates():
+    # -B -M: also follow photos renamed onto a name another photo just left (renumbering).
+    # Renames inside one commit are applied together, so a reused number keeps the right date.
     dates = {}
     try:
         out = subprocess.run(
-            ['git', 'log', '--reverse', '-M', '--format=C%ct', '--name-status', '--', 'assets/projects'],
+            ['git', 'log', '--reverse', '-B', '-M', '--format=C%ct', '--name-status', '--', 'assets/projects'],
             capture_output=True, text=True, check=True).stdout
     except Exception:
         return dates
-    t = 0
+    t, pending = 0, []
+    def flush():
+        snap = dict(dates)
+        for kind, a, b in pending:
+            if kind == 'A':
+                dates[a] = t
+            else:
+                dates[b] = snap.get(a, t)
+        pending.clear()
     for line in out.splitlines():
         if line.startswith('C') and line[1:].isdigit():
+            flush()
             t = int(line[1:])
             continue
         parts = line.split('\t')
         if parts[0] == 'A' and len(parts) == 2:
-            dates[parts[1]] = t
+            pending.append(('A', parts[1], None))
         elif parts[0].startswith('R') and len(parts) == 3:
-            dates[parts[2]] = dates.get(parts[1], t)
+            pending.append(('R', parts[1], parts[2]))
+    flush()
     return dates
 
 added = get_added_dates()

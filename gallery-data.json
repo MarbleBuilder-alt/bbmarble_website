@@ -219,13 +219,13 @@
         "location": "Fremont",
         "filter_tag": "kitchen",
         "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Fremont-2026_04.jpeg"
+        "src": "assets/projects/2026/Kitchen-Fremont-2026_02.jpeg"
     },
     {
         "location": "Fremont",
         "filter_tag": "kitchen",
         "year": "2026",
-        "src": "assets/projects/2026/Kitchen-Fremont-2026_02.jpeg"
+        "src": "assets/projects/2026/Kitchen-Fremont-2026_01.jpeg"
     },
     {
         "location": "Cupertino",
@@ -279,49 +279,13 @@
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2025",
-        "src": "assets/projects/2025/Kitchen-Saratoga-2025_11.jpeg"
+        "src": "assets/projects/2025/Kitchen-Saratoga-2025_01.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "fireplace",
         "year": "2025",
-        "src": "assets/projects/2025/Fireplace-Saratoga-2025_05.jpeg"
-    },
-    {
-        "location": "Menlo Park",
-        "filter_tag": "kitchen",
-        "year": "2025",
-        "src": "assets/projects/2025/Kitchen-Menlo Park-2025_14.jpeg"
-    },
-    {
-        "location": "Menlo Park",
-        "filter_tag": "kitchen",
-        "year": "2025",
-        "src": "assets/projects/2025/Kitchen-Menlo Park-2025_13.jpeg"
-    },
-    {
-        "location": "Menlo Park",
-        "filter_tag": "kitchen",
-        "year": "2025",
-        "src": "assets/projects/2025/Kitchen-Menlo Park-2025_12.jpeg"
-    },
-    {
-        "location": "Menlo Park",
-        "filter_tag": "kitchen",
-        "year": "2025",
-        "src": "assets/projects/2025/Kitchen-Menlo Park-2025_11.jpeg"
-    },
-    {
-        "location": "Menlo Park",
-        "filter_tag": "kitchen",
-        "year": "2025",
-        "src": "assets/projects/2025/Kitchen-Menlo Park-2025_10.jpeg"
-    },
-    {
-        "location": "Menlo Park",
-        "filter_tag": "kitchen",
-        "year": "2025",
-        "src": "assets/projects/2025/Kitchen-Menlo Park-2025_09.jpeg"
+        "src": "assets/projects/2025/Fireplace-Saratoga-2025_01.jpeg"
     },
     {
         "location": "Menlo Park",
@@ -333,25 +297,43 @@
         "location": "Menlo Park",
         "filter_tag": "kitchen",
         "year": "2025",
+        "src": "assets/projects/2025/Kitchen-Menlo Park-2025_07.jpeg"
+    },
+    {
+        "location": "Menlo Park",
+        "filter_tag": "kitchen",
+        "year": "2025",
+        "src": "assets/projects/2025/Kitchen-Menlo Park-2025_06.jpeg"
+    },
+    {
+        "location": "Menlo Park",
+        "filter_tag": "kitchen",
+        "year": "2025",
+        "src": "assets/projects/2025/Kitchen-Menlo Park-2025_05.jpeg"
+    },
+    {
+        "location": "Menlo Park",
+        "filter_tag": "kitchen",
+        "year": "2025",
+        "src": "assets/projects/2025/Kitchen-Menlo Park-2025_04.jpeg"
+    },
+    {
+        "location": "Menlo Park",
+        "filter_tag": "kitchen",
+        "year": "2025",
+        "src": "assets/projects/2025/Kitchen-Menlo Park-2025_03.jpeg"
+    },
+    {
+        "location": "Menlo Park",
+        "filter_tag": "kitchen",
+        "year": "2025",
         "src": "assets/projects/2025/Kitchen-Menlo Park-2025_02.jpeg"
     },
     {
         "location": "Menlo Park",
-        "filter_tag": "bathroom",
+        "filter_tag": "kitchen",
         "year": "2025",
-        "src": "assets/projects/2025/Bathroom-Menlo Park-2025_15.jpeg"
-    },
-    {
-        "location": "Menlo Park",
-        "filter_tag": "bathroom",
-        "year": "2025",
-        "src": "assets/projects/2025/Bathroom-Menlo Park-2025_07.jpeg"
-    },
-    {
-        "location": "Menlo Park",
-        "filter_tag": "bathroom",
-        "year": "2025",
-        "src": "assets/projects/2025/Bathroom-Menlo Park-2025_06.jpeg"
+        "src": "assets/projects/2025/Kitchen-Menlo Park-2025_01.jpeg"
     },
     {
         "location": "Menlo Park",
@@ -360,22 +342,22 @@
         "src": "assets/projects/2025/Bathroom-Menlo Park-2025_04.jpeg"
     },
     {
-        "location": "Santa Clara",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/2024/Kitchen-Santa Clara-2024_14.jpeg"
+        "location": "Menlo Park",
+        "filter_tag": "bathroom",
+        "year": "2025",
+        "src": "assets/projects/2025/Bathroom-Menlo Park-2025_03.jpeg"
     },
     {
-        "location": "Santa Clara",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/2024/Kitchen-Santa Clara-2024_13.jpeg"
+        "location": "Menlo Park",
+        "filter_tag": "bathroom",
+        "year": "2025",
+        "src": "assets/projects/2025/Bathroom-Menlo Park-2025_02.jpeg"
     },
     {
-        "location": "Santa Clara",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/2024/Kitchen-Santa Clara-2024_11.jpeg"
+        "location": "Menlo Park",
+        "filter_tag": "bathroom",
+        "year": "2025",
+        "src": "assets/projects/2025/Bathroom-Menlo Park-2025_01.jpeg"
     },
     {
         "location": "Santa Clara",
@@ -405,6 +387,18 @@
         "location": "Santa Clara",
         "filter_tag": "kitchen",
         "year": "2024",
+        "src": "assets/projects/2024/Kitchen-Santa Clara-2024_06.jpeg"
+    },
+    {
+        "location": "Santa Clara",
+        "filter_tag": "kitchen",
+        "year": "2024",
+        "src": "assets/projects/2024/Kitchen-Santa Clara-2024_05.jpeg"
+    },
+    {
+        "location": "Santa Clara",
+        "filter_tag": "kitchen",
+        "year": "2024",
         "src": "assets/projects/2024/Kitchen-Santa Clara-2024_04.jpeg"
     },
     {
@@ -421,45 +415,51 @@
     },
     {
         "location": "Santa Clara",
+        "filter_tag": "kitchen",
+        "year": "2024",
+        "src": "assets/projects/2024/Kitchen-Santa Clara-2024_01.jpeg"
+    },
+    {
+        "location": "Santa Clara",
         "filter_tag": "fireplace",
         "year": "2024",
-        "src": "assets/projects/2024/Fireplace-Santa Clara-2024_12.jpeg"
+        "src": "assets/projects/2024/Fireplace-Santa Clara-2024_01.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "bathroom",
         "year": "2024",
-        "src": "assets/projects/2024/Bathroom-Santa Clara-2024_06.jpeg"
+        "src": "assets/projects/2024/Bathroom-Santa Clara-2024_02.jpeg"
     },
     {
         "location": "Santa Clara",
         "filter_tag": "bathroom",
         "year": "2024",
-        "src": "assets/projects/2024/Bathroom-Santa Clara-2024_05.jpeg"
-    },
-    {
-        "location": "San Jose Showroom",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/2024/Kitchen- San Jose showroom-2024_10.jpeg"
-    },
-    {
-        "location": "San Jose Showroom",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/2024/Kitchen- San Jose showroom-2024_08.jpeg"
-    },
-    {
-        "location": "San Jose Showroom",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/2024/Kitchen- San Jose showroom-2024_05.jpeg"
+        "src": "assets/projects/2024/Bathroom-Santa Clara-2024_01.jpeg"
     },
     {
         "location": "San Jose Showroom",
         "filter_tag": "kitchen",
         "year": "2024",
         "src": "assets/projects/2024/Kitchen- San Jose showroom-2024_04.jpeg"
+    },
+    {
+        "location": "San Jose Showroom",
+        "filter_tag": "kitchen",
+        "year": "2024",
+        "src": "assets/projects/2024/Kitchen- San Jose showroom-2024_03.jpeg"
+    },
+    {
+        "location": "San Jose Showroom",
+        "filter_tag": "kitchen",
+        "year": "2024",
+        "src": "assets/projects/2024/Kitchen- San Jose showroom-2024_02.jpeg"
+    },
+    {
+        "location": "San Jose Showroom",
+        "filter_tag": "kitchen",
+        "year": "2024",
+        "src": "assets/projects/2024/Kitchen- San Jose showroom-2024_01.jpeg"
     },
     {
         "location": "San Jose",
@@ -513,18 +513,6 @@
         "location": "Millbrae",
         "filter_tag": "kitchen",
         "year": "2024",
-        "src": "assets/projects/2024/Kitchen-Millbrae-2024_16.jpeg"
-    },
-    {
-        "location": "Millbrae",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/2024/Kitchen-Millbrae-2024_15.jpeg"
-    },
-    {
-        "location": "Millbrae",
-        "filter_tag": "kitchen",
-        "year": "2024",
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_12.jpeg"
     },
     {
@@ -550,6 +538,12 @@
         "filter_tag": "kitchen",
         "year": "2024",
         "src": "assets/projects/2024/Kitchen-Millbrae-2024_08.jpeg"
+    },
+    {
+        "location": "Millbrae",
+        "filter_tag": "kitchen",
+        "year": "2024",
+        "src": "assets/projects/2024/Kitchen-Millbrae-2024_07.jpeg"
     },
     {
         "location": "Millbrae",
@@ -583,15 +577,15 @@
     },
     {
         "location": "Millbrae",
-        "filter_tag": "fireplace",
+        "filter_tag": "kitchen",
         "year": "2024",
-        "src": "assets/projects/2024/Fireplace-Millbrae-2024_01.jpeg"
+        "src": "assets/projects/2024/Kitchen-Millbrae-2024_01.jpeg"
     },
     {
         "location": "Millbrae",
-        "filter_tag": "bathroom",
+        "filter_tag": "fireplace",
         "year": "2024",
-        "src": "assets/projects/2024/Bathroom-Millbrae-2024_04.jpeg"
+        "src": "assets/projects/2024/Fireplace-Millbrae-2024_01.jpeg"
     },
     {
         "location": "Millbrae",
@@ -603,19 +597,19 @@
         "location": "Millbrae",
         "filter_tag": "bathroom",
         "year": "2024",
+        "src": "assets/projects/2024/Bathroom-Millbrae-2024_02.jpeg"
+    },
+    {
+        "location": "Millbrae",
+        "filter_tag": "bathroom",
+        "year": "2024",
         "src": "assets/projects/2024/Bathroom-Millbrae-2024_01.jpeg"
     },
     {
         "location": "Los Gatos",
         "filter_tag": "kitchen",
         "year": "2024",
-        "src": "assets/projects/2024/Kitchen-Los Gatos-2024_10.jpeg"
-    },
-    {
-        "location": "Los Gatos",
-        "filter_tag": "kitchen",
-        "year": "2024",
-        "src": "assets/projects/2024/Kitchen-Los Gatos-2024_08.jpeg"
+        "src": "assets/projects/2024/Kitchen-Los Gatos-2024_03.jpeg"
     },
     {
         "location": "Los Gatos",
@@ -624,16 +618,22 @@
         "src": "assets/projects/2024/Kitchen-Los Gatos-2024_02.jpeg"
     },
     {
-        "location": "Hillsborough",
-        "filter_tag": "bathroom",
+        "location": "Los Gatos",
+        "filter_tag": "kitchen",
         "year": "2024",
-        "src": "assets/projects/2024/Bathroom-Hillsborough-2024_07.jpeg"
+        "src": "assets/projects/2024/Kitchen-Los Gatos-2024_01.jpeg"
     },
     {
         "location": "Hillsborough",
         "filter_tag": "bathroom",
         "year": "2024",
-        "src": "assets/projects/2024/Bathroom-Hillsborough-2024_04.jpeg"
+        "src": "assets/projects/2024/Bathroom-Hillsborough-2024_02.jpeg"
+    },
+    {
+        "location": "Hillsborough",
+        "filter_tag": "bathroom",
+        "year": "2024",
+        "src": "assets/projects/2024/Bathroom-Hillsborough-2024_01.jpeg"
     },
     {
         "location": "Cupertino",
@@ -699,37 +699,37 @@
         "location": "Valore Showroom",
         "filter_tag": "kitchen",
         "year": "2023",
-        "src": "assets/projects/2023/Kitchen-Valore Showroom-2023_10.jpeg"
-    },
-    {
-        "location": "Valore Showroom",
-        "filter_tag": "kitchen",
-        "year": "2023",
-        "src": "assets/projects/2023/Kitchen-Valore Showroom-2023_09.jpeg"
-    },
-    {
-        "location": "Valore Showroom",
-        "filter_tag": "kitchen",
-        "year": "2023",
-        "src": "assets/projects/2023/Kitchen-Valore Showroom-2023_07.jpeg"
-    },
-    {
-        "location": "Valore Showroom",
-        "filter_tag": "kitchen",
-        "year": "2023",
         "src": "assets/projects/2023/Kitchen-Valore Showroom-2023_04.jpeg"
     },
     {
-        "location": "Saratoga",
+        "location": "Valore Showroom",
         "filter_tag": "kitchen",
         "year": "2023",
-        "src": "assets/projects/2023/Kitchen-Saratoga-2023_06.jpeg"
+        "src": "assets/projects/2023/Kitchen-Valore Showroom-2023_03.jpeg"
+    },
+    {
+        "location": "Valore Showroom",
+        "filter_tag": "kitchen",
+        "year": "2023",
+        "src": "assets/projects/2023/Kitchen-Valore Showroom-2023_02.jpeg"
+    },
+    {
+        "location": "Valore Showroom",
+        "filter_tag": "kitchen",
+        "year": "2023",
+        "src": "assets/projects/2023/Kitchen-Valore Showroom-2023_01.jpeg"
     },
     {
         "location": "Saratoga",
         "filter_tag": "kitchen",
         "year": "2023",
         "src": "assets/projects/2023/Kitchen-Saratoga-2023_05.jpeg"
+    },
+    {
+        "location": "Saratoga",
+        "filter_tag": "kitchen",
+        "year": "2023",
+        "src": "assets/projects/2023/Kitchen-Saratoga-2023_04.jpeg"
     },
     {
         "location": "Saratoga",
@@ -873,19 +873,13 @@
         "location": "Mountain View",
         "filter_tag": "kitchen",
         "year": "2023",
-        "src": "assets/projects/2023/Kitchen-Mountain View-2023_07.jpeg"
+        "src": "assets/projects/2023/Kitchen-Mountain View-2023_02.jpeg"
     },
     {
         "location": "Mountain View",
         "filter_tag": "kitchen",
         "year": "2023",
-        "src": "assets/projects/2023/Kitchen-Mountain View-2023_03.jpeg"
-    },
-    {
-        "location": "Los Altos",
-        "filter_tag": "kitchen",
-        "year": "2023",
-        "src": "assets/projects/2023/Kitchen-Los Altos-2023_03.jpeg"
+        "src": "assets/projects/2023/Kitchen-Mountain View-2023_01.jpeg"
     },
     {
         "location": "Los Altos",
@@ -894,28 +888,34 @@
         "src": "assets/projects/2023/Kitchen-Los Altos-2023_02.jpeg"
     },
     {
-        "location": "Cupertino",
+        "location": "Los Altos",
         "filter_tag": "kitchen",
         "year": "2023",
-        "src": "assets/projects/2023/Kitchen-Cupertino-2023_12.jpeg"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "kitchen",
-        "year": "2023",
-        "src": "assets/projects/2023/Kitchen-Cupertino-2023_10.jpeg"
-    },
-    {
-        "location": "Cupertino",
-        "filter_tag": "kitchen",
-        "year": "2023",
-        "src": "assets/projects/2023/Kitchen-Cupertino-2023_08.jpeg"
+        "src": "assets/projects/2023/Kitchen-Los Altos-2023_01.jpeg"
     },
     {
         "location": "Cupertino",
         "filter_tag": "kitchen",
         "year": "2023",
         "src": "assets/projects/2023/Kitchen-Cupertino-2023_04.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "kitchen",
+        "year": "2023",
+        "src": "assets/projects/2023/Kitchen-Cupertino-2023_03.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "kitchen",
+        "year": "2023",
+        "src": "assets/projects/2023/Kitchen-Cupertino-2023_02.jpeg"
+    },
+    {
+        "location": "Cupertino",
+        "filter_tag": "kitchen",
+        "year": "2023",
+        "src": "assets/projects/2023/Kitchen-Cupertino-2023_01.jpeg"
     },
     {
         "location": "Redwood City",
@@ -957,13 +957,13 @@
         "location": "Portola Valley",
         "filter_tag": "bathroom",
         "year": "2022",
-        "src": "assets/projects/2022/Bathroom-Portola Valley-2022_07.jpeg"
+        "src": "assets/projects/2022/Bathroom-Portola Valley-2022_02.jpeg"
     },
     {
         "location": "Portola Valley",
         "filter_tag": "bathroom",
         "year": "2022",
-        "src": "assets/projects/2022/Bathroom-Portola Valley-2022_06.jpeg"
+        "src": "assets/projects/2022/Bathroom-Portola Valley-2022_01.jpeg"
     },
     {
         "location": "Pleasanton",
@@ -1134,6 +1134,12 @@
         "src": "assets/projects/2022/Bathroom-Cupertino-2022_01.jpeg"
     },
     {
+        "location": "Bay Area",
+        "filter_tag": "kitchen",
+        "year": "2021",
+        "src": "assets/projects/2021/Kitchen-Bay Area-2021_05.jpeg"
+    },
+    {
         "location": "Long Beach",
         "filter_tag": "kitchen",
         "year": "2021",
@@ -1161,18 +1167,6 @@
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
-        "src": "assets/projects/2021/Kitchen-Bay Area-2021_10.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "kitchen",
-        "year": "2021",
-        "src": "assets/projects/2021/Kitchen-Bay Area-2021_09.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "kitchen",
-        "year": "2021",
         "src": "assets/projects/2021/Kitchen-Bay Area-2021_08.jpeg"
     },
     {
@@ -1185,7 +1179,13 @@
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
-        "src": "assets/projects/2021/Kitchen-Bay Area-2021_05.jpeg"
+        "src": "assets/projects/2021/Kitchen-Bay Area-2021_06.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "kitchen",
+        "year": "2021",
+        "src": "assets/projects/2021/Kitchen-Bay Area-2021_04.jpeg"
     },
     {
         "location": "Bay Area",
@@ -1461,19 +1461,19 @@
         "location": "Bay Area",
         "filter_tag": "kitchen",
         "year": "2021",
-        "src": "assets/projects/2021/Kitchen-Bay Area-2021_14.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "kitchen",
-        "year": "2021",
-        "src": "assets/projects/2021/Kitchen-Bay Area-2021_12.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "kitchen",
-        "year": "2021",
         "src": "assets/projects/2021/Kitchen-Bay Area-2021_11.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "kitchen",
+        "year": "2021",
+        "src": "assets/projects/2021/Kitchen-Bay Area-2021_10.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "kitchen",
+        "year": "2021",
+        "src": "assets/projects/2021/Kitchen-Bay Area-2021_09.jpeg"
     },
     {
         "location": "Bay Area",
@@ -1623,12 +1623,6 @@
         "location": "Bay Area",
         "filter_tag": "outdoor",
         "year": "Before",
-        "src": "assets/projects/Archive/Outdoor-Bay Area_07.jpeg"
-    },
-    {
-        "location": "Bay Area",
-        "filter_tag": "outdoor",
-        "year": "Before",
         "src": "assets/projects/Archive/Outdoor-Bay Area_06.jpeg"
     },
     {
@@ -1657,15 +1651,15 @@
     },
     {
         "location": "Bay Area",
-        "filter_tag": "kitchen",
+        "filter_tag": "outdoor",
         "year": "Before",
-        "src": "assets/projects/Archive/Kitchen-Bay Area_01.jpeg"
+        "src": "assets/projects/Archive/Outdoor-Bay Area_01.jpeg"
     },
     {
         "location": "Bay Area",
-        "filter_tag": "fireplace",
+        "filter_tag": "kitchen",
         "year": "Before",
-        "src": "assets/projects/Archive/Fireplace-Bay Area_09.jpeg"
+        "src": "assets/projects/Archive/Kitchen-Bay Area_01.jpeg"
     },
     {
         "location": "Bay Area",
@@ -1684,6 +1678,12 @@
         "filter_tag": "fireplace",
         "year": "Before",
         "src": "assets/projects/Archive/Fireplace-Bay Area_06.jpeg"
+    },
+    {
+        "location": "Bay Area",
+        "filter_tag": "fireplace",
+        "year": "Before",
+        "src": "assets/projects/Archive/Fireplace-Bay Area_05.jpeg"
     },
     {
         "location": "Bay Area",
