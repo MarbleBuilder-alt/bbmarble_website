@@ -102,6 +102,12 @@ def build():
         g = groups.setdefault(key, {"city": city, "year": item["year"], "commercial": commercial, "photos": []})
         g["photos"].append(item)
 
+    # Within each project show rooms in a fixed order: kitchen first, then bathroom,
+    # fireplace, laundry, outdoor, other. Photos keep their existing order within a room.
+    room_order = list(ROOM)
+    for g in groups.values():
+        g["photos"].sort(key=lambda p: room_order.index(p["filter_tag"]) if p["filter_tag"] in room_order else len(room_order))
+
     notes = {}
     if os.path.exists(NOTES_FILE):
         notes = json.load(open(NOTES_FILE))
