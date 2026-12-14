@@ -181,7 +181,7 @@ def build():
         n = len(g["photos"])
         sections.append(f'''<article class="project" id="{key}" data-types="{' '.join(sorted(types))}">
 <div class="project-head">
-<h2><span class="en">{esc(title_en)}, {y_in}</span><span class="zh-text">{esc(title_zh)}（{y_zh}）</span></h2>
+<h2><span class="en">{esc(title_en)}</span><span class="zh-text">{esc(title_zh)}</span></h2>
 <div class="project-meta"><span class="en">{y_label} · {n} photo{'s' if n != 1 else ''}</span><span class="zh-text">{y_zh_meta} · {n} 张照片</span></div>
 </div>
 {note_html}
