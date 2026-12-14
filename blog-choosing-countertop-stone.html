@@ -333,6 +333,44 @@
     }
     .article-body a, .post-cta p a { color: var(--charcoal); text-decoration: underline; text-underline-offset: 3px; }
     .article-body a:hover, .post-cta p a:hover { color: var(--gold); }
+    .article-body a, .post-cta p a { color: var(--charcoal); text-decoration: underline; text-underline-offset: 3px; }
+    .article-body a:hover, .post-cta p a:hover { color: var(--gold); }
+    /* Fit the comparison table without sideways scrolling */
+    .compare-table { min-width: 0; table-layout: auto; font-size: .8rem; }
+    .compare-table th { white-space: normal; letter-spacing: .08em; padding: .9rem .45rem; vertical-align: bottom; }
+    .compare-table td { padding: .8rem .45rem; }
+    .compare-table td:first-child { white-space: normal; font-size: 1rem; }
+    @media (max-width: 720px) {
+      .table-wrap { background: none; border: none; overflow: visible; }
+      .compare-table, .compare-table tbody, .compare-table tr, .compare-table td { display: block; width: 100%; }
+      .compare-table thead { display: none; }
+      .compare-table tr { background: var(--white); border: 1px solid var(--stone-100); margin-bottom: .9rem; padding: .4rem 1rem .6rem; }
+      .compare-table td { display: flex; justify-content: space-between; gap: 1rem; padding: .45rem 0; border-bottom: 1px solid var(--stone-100); text-align: right; }
+      .compare-table td::before { content: attr(data-en); text-align: left; font-size: .66rem; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--stone-400); padding-top: .15rem; }
+      body.zh .compare-table td::before { content: attr(data-zh); letter-spacing: .04em; font-size: .78rem; }
+      .compare-table td:first-child { display: block; text-align: left; font-size: 1.25rem; border-bottom: 1px solid var(--stone-200); padding: .5rem 0 .6rem; }
+      .compare-table td:first-child::before { content: none; }
+      .compare-table tr td:last-child { border-bottom: none; }
+    }
+    .article-body a, .post-cta p a { color: var(--charcoal); text-decoration: underline; text-underline-offset: 3px; }
+    .article-body a:hover, .post-cta p a:hover { color: var(--gold); }
+    /* Fit the comparison table without sideways scrolling */
+    .compare-table { min-width: 0; table-layout: auto; font-size: .8rem; }
+    .compare-table th { white-space: normal; letter-spacing: .08em; padding: .9rem .45rem; vertical-align: bottom; }
+    .compare-table td { padding: .8rem .45rem; }
+    .compare-table td:first-child { white-space: normal; font-size: 1rem; }
+    @media (max-width: 720px) {
+      .table-wrap { background: none; border: none; overflow: visible; }
+      .compare-table, .compare-table tbody, .compare-table tr, .compare-table td { display: block; width: 100%; }
+      .compare-table thead { display: none; }
+      .compare-table tr { background: var(--white); border: 1px solid var(--stone-100); margin-bottom: .9rem; padding: .4rem 1rem .6rem; }
+      .compare-table td { display: flex; justify-content: space-between; gap: 1rem; padding: .45rem 0; border-bottom: 1px solid var(--stone-100); text-align: right; }
+      .compare-table td::before { content: attr(data-en); text-align: left; font-size: .66rem; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--stone-400); padding-top: .15rem; }
+      body.zh .compare-table td::before { content: attr(data-zh); letter-spacing: .04em; font-size: .78rem; }
+      .compare-table td:first-child { display: block; text-align: left; font-size: 1.25rem; border-bottom: 1px solid var(--stone-200); padding: .5rem 0 .6rem; }
+      .compare-table td:first-child::before, body.zh .compare-table td:first-child::before { content: none; }
+      .compare-table tr td:last-child { border-bottom: none; }
+    }
   </style>
 </head>
 <body>
@@ -379,64 +417,64 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="en">Porcelain</span><span class="zh-text">瓷板</span></td>
-<td><span class="en">Man-made</span><span class="zh-text">人造</span></td>
-<td><span class="en">Very low</span><span class="zh-text">极低</span></td>
-<td><span class="en">Stone, marble or concrete looks</span><span class="zh-text">仿石、仿大理石或仿水泥</span></td>
-<td><span class="en">Very good</span><span class="zh-text">很好</span></td>
-<td><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
-<td><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
-<td><span class="en">Yes</span><span class="zh-text">适合</span></td>
+<td data-en="Material" data-zh="材料"><span class="en">Porcelain</span><span class="zh-text">瓷板</span></td>
+<td data-en="Family" data-zh="类别"><span class="en">Man-made</span><span class="zh-text">人造</span></td>
+<td data-en="Upkeep" data-zh="保养"><span class="en">Very low</span><span class="zh-text">极低</span></td>
+<td data-en="Look" data-zh="外观"><span class="en">Stone, marble or concrete looks</span><span class="zh-text">仿石、仿大理石或仿水泥</span></td>
+<td data-en="Scratches" data-zh="耐刮擦"><span class="en">Very good</span><span class="zh-text">很好</span></td>
+<td data-en="Heat" data-zh="耐热"><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
+<td data-en="Stains &amp; etching" data-zh="防污与防蚀"><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
+<td data-en="Outdoors" data-zh="户外使用"><span class="en">Yes</span><span class="zh-text">适合</span></td>
 </tr>
 <tr>
-<td><span class="en">Dekton (sintered stone)</span><span class="zh-text">Dekton（烧结石）</span></td>
-<td><span class="en">Man-made</span><span class="zh-text">人造</span></td>
-<td><span class="en">Very low</span><span class="zh-text">极低</span></td>
-<td><span class="en">Stone, marble, concrete or solid colors</span><span class="zh-text">仿石、仿大理石、仿水泥或纯色</span></td>
-<td><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
-<td><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
-<td><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
-<td><span class="en">Yes</span><span class="zh-text">适合</span></td>
+<td data-en="Material" data-zh="材料"><span class="en">Dekton (sintered stone)</span><span class="zh-text">Dekton（烧结石）</span></td>
+<td data-en="Family" data-zh="类别"><span class="en">Man-made</span><span class="zh-text">人造</span></td>
+<td data-en="Upkeep" data-zh="保养"><span class="en">Very low</span><span class="zh-text">极低</span></td>
+<td data-en="Look" data-zh="外观"><span class="en">Stone, marble, concrete or solid colors</span><span class="zh-text">仿石、仿大理石、仿水泥或纯色</span></td>
+<td data-en="Scratches" data-zh="耐刮擦"><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
+<td data-en="Heat" data-zh="耐热"><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
+<td data-en="Stains &amp; etching" data-zh="防污与防蚀"><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
+<td data-en="Outdoors" data-zh="户外使用"><span class="en">Yes</span><span class="zh-text">适合</span></td>
 </tr>
 <tr>
-<td><span class="en">Quartz</span><span class="zh-text">石英石</span></td>
-<td><span class="en">Man-made</span><span class="zh-text">人造</span></td>
-<td><span class="en">Very low</span><span class="zh-text">极低</span></td>
-<td><span class="en">Consistent pattern</span><span class="zh-text">花纹一致</span></td>
-<td><span class="en">Very good</span><span class="zh-text">很好</span></td>
-<td><span class="en">Fair</span><span class="zh-text">一般</span></td>
-<td><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
-<td><span class="en">No</span><span class="zh-text">不适合</span></td>
+<td data-en="Material" data-zh="材料"><span class="en">Quartz</span><span class="zh-text">石英石</span></td>
+<td data-en="Family" data-zh="类别"><span class="en">Man-made</span><span class="zh-text">人造</span></td>
+<td data-en="Upkeep" data-zh="保养"><span class="en">Very low</span><span class="zh-text">极低</span></td>
+<td data-en="Look" data-zh="外观"><span class="en">Consistent pattern</span><span class="zh-text">花纹一致</span></td>
+<td data-en="Scratches" data-zh="耐刮擦"><span class="en">Very good</span><span class="zh-text">很好</span></td>
+<td data-en="Heat" data-zh="耐热"><span class="en">Fair</span><span class="zh-text">一般</span></td>
+<td data-en="Stains &amp; etching" data-zh="防污与防蚀"><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
+<td data-en="Outdoors" data-zh="户外使用"><span class="en">No</span><span class="zh-text">不适合</span></td>
 </tr>
 <tr>
-<td><span class="en">Marble</span><span class="zh-text">大理石</span></td>
-<td><span class="en">Natural</span><span class="zh-text">天然</span></td>
-<td><span class="en">High</span><span class="zh-text">高</span></td>
-<td><span class="en">Classic veining, develops a patina</span><span class="zh-text">经典纹理，会形成岁月痕迹</span></td>
-<td><span class="en">Fair</span><span class="zh-text">一般</span></td>
-<td><span class="en">Good</span><span class="zh-text">良好</span></td>
-<td><span class="en">Etches and stains</span><span class="zh-text">易被腐蚀和沾染</span></td>
-<td><span class="en">Not usually</span><span class="zh-text">通常不适合</span></td>
+<td data-en="Material" data-zh="材料"><span class="en">Marble</span><span class="zh-text">大理石</span></td>
+<td data-en="Family" data-zh="类别"><span class="en">Natural</span><span class="zh-text">天然</span></td>
+<td data-en="Upkeep" data-zh="保养"><span class="en">High</span><span class="zh-text">高</span></td>
+<td data-en="Look" data-zh="外观"><span class="en">Classic veining, develops a patina</span><span class="zh-text">经典纹理，会形成岁月痕迹</span></td>
+<td data-en="Scratches" data-zh="耐刮擦"><span class="en">Fair</span><span class="zh-text">一般</span></td>
+<td data-en="Heat" data-zh="耐热"><span class="en">Good</span><span class="zh-text">良好</span></td>
+<td data-en="Stains &amp; etching" data-zh="防污与防蚀"><span class="en">Etches and stains</span><span class="zh-text">易被腐蚀和沾染</span></td>
+<td data-en="Outdoors" data-zh="户外使用"><span class="en">Not usually</span><span class="zh-text">通常不适合</span></td>
 </tr>
 <tr>
-<td><span class="en">Quartzite</span><span class="zh-text">石英岩</span></td>
-<td><span class="en">Natural</span><span class="zh-text">天然</span></td>
-<td><span class="en">Moderate</span><span class="zh-text">中等</span></td>
-<td><span class="en">Marble-like veining</span><span class="zh-text">类似大理石的纹理</span></td>
-<td><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
-<td><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
-<td><span class="en">Good, when sealed</span><span class="zh-text">密封后良好</span></td>
-<td><span class="en">Often</span><span class="zh-text">多数适合</span></td>
+<td data-en="Material" data-zh="材料"><span class="en">Quartzite</span><span class="zh-text">石英岩</span></td>
+<td data-en="Family" data-zh="类别"><span class="en">Natural</span><span class="zh-text">天然</span></td>
+<td data-en="Upkeep" data-zh="保养"><span class="en">Moderate</span><span class="zh-text">中等</span></td>
+<td data-en="Look" data-zh="外观"><span class="en">Marble-like veining</span><span class="zh-text">类似大理石的纹理</span></td>
+<td data-en="Scratches" data-zh="耐刮擦"><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
+<td data-en="Heat" data-zh="耐热"><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
+<td data-en="Stains &amp; etching" data-zh="防污与防蚀"><span class="en">Good, when sealed</span><span class="zh-text">密封后良好</span></td>
+<td data-en="Outdoors" data-zh="户外使用"><span class="en">Often</span><span class="zh-text">多数适合</span></td>
 </tr>
 <tr>
-<td><span class="en">Granite</span><span class="zh-text">花岗岩</span></td>
-<td><span class="en">Natural</span><span class="zh-text">天然</span></td>
-<td><span class="en">Low to moderate</span><span class="zh-text">低至中等</span></td>
-<td><span class="en">Speckled or flowing patterns</span><span class="zh-text">斑点或流动纹理</span></td>
-<td><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
-<td><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
-<td><span class="en">Good, when sealed</span><span class="zh-text">密封后良好</span></td>
-<td><span class="en">Yes</span><span class="zh-text">适合</span></td>
+<td data-en="Material" data-zh="材料"><span class="en">Granite</span><span class="zh-text">花岗岩</span></td>
+<td data-en="Family" data-zh="类别"><span class="en">Natural</span><span class="zh-text">天然</span></td>
+<td data-en="Upkeep" data-zh="保养"><span class="en">Low to moderate</span><span class="zh-text">低至中等</span></td>
+<td data-en="Look" data-zh="外观"><span class="en">Speckled or flowing patterns</span><span class="zh-text">斑点或流动纹理</span></td>
+<td data-en="Scratches" data-zh="耐刮擦"><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
+<td data-en="Heat" data-zh="耐热"><span class="en">Excellent</span><span class="zh-text">极佳</span></td>
+<td data-en="Stains &amp; etching" data-zh="防污与防蚀"><span class="en">Good, when sealed</span><span class="zh-text">密封后良好</span></td>
+<td data-en="Outdoors" data-zh="户外使用"><span class="en">Yes</span><span class="zh-text">适合</span></td>
 </tr>
 </tbody>
 </table></div>
