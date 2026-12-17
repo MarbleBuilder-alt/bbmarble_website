@@ -1,5 +1,19 @@
 [
     {
+        "location": "San Francisco",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "job": 1,
+        "src": "assets/projects/2026/Kitchen-San Francisco-2026_02.jpeg"
+    },
+    {
+        "location": "San Francisco",
+        "filter_tag": "kitchen",
+        "year": "2026",
+        "job": 1,
+        "src": "assets/projects/2026/Kitchen-San Francisco-2026_01.jpeg"
+    },
+    {
         "location": "Redwood City",
         "filter_tag": "kitchen",
         "year": "2026",

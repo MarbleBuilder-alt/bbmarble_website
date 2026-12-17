@@ -49,7 +49,7 @@ CITY_ZH = {
     "Atherton": "阿瑟顿", "Cupertino": "库比蒂诺", "Fremont": "弗里蒙特", "Hillsborough": "希尔斯伯勒",
     "Long Beach": "长滩", "Los Altos": "洛斯阿尔托斯", "Los Gatos": "洛斯加托斯", "Menlo Park": "门洛帕克",
     "Millbrae": "米尔布雷", "Mountain View": "山景城", "Palo Alto": "帕洛阿尔托", "Pleasanton": "普莱森顿",
-    "Portola Valley": "波托拉谷", "Redwood City": "红木城", "San Carlos": "圣卡洛斯", "San Jose": "圣何塞",
+    "Portola Valley": "波托拉谷", "Redwood City": "红木城", "San Carlos": "圣卡洛斯", "San Francisco": "旧金山", "San Jose": "圣何塞",
     "Santa Clara": "圣克拉拉", "Saratoga": "萨拉托加", "Sunnyvale": "桑尼维尔", "Walnut Creek": "核桃溪", "Walnut Creek Showroom": "核桃溪展厅", "Bay Area": "湾区",
 }
 
